@@ -1,0 +1,24 @@
+# agent
+
+Bộ **Claude Code skills** phục vụ quy trình SEO & nội dung.
+
+## Skills
+
+| Skill | Chức năng |
+|---|---|
+| [`content-outline`](skills/content-outline) | Dựng dàn ý bài viết chuẩn SEO từ một từ khóa chính |
+| [`meta-writer`](skills/meta-writer) | Viết title tag + meta description chuẩn SEO |
+| [`content-image`](skills/content-image) | Thiết kế ảnh bài viết (thumbnail, infographic, sơ đồ…) bằng SVG rồi xuất PNG sắc nét — miễn phí, không cần API |
+| [`content-score-nganhnhakhoa`](skills/content-score-nganhnhakhoa) | Chấm điểm bài viết nha khoa theo checklist chuẩn (thang 100) |
+| [`onpage-check`](skills/onpage-check) | Kiểm tra SEO on-page kỹ thuật của một URL (title, meta, heading, ALT…) |
+| [`keyword`](skills/keyword) | Gom nhóm / phân loại keyword SEO |
+
+## Cài đặt
+
+Copy thư mục skill vào `~/.claude/skills/` là dùng được. Trong Claude Code gọi bằng
+`/<tên-skill>` hoặc nói yêu cầu tương ứng, ví dụ *"lên dàn ý bài về X"*, *"làm thumbnail cho bài"*.
+
+## Yêu cầu
+
+- Một số skill dùng Python 3 cho script phụ trợ.
+- `content-image` render SVG→PNG bằng Google Chrome (fallback `qlmanage` trên macOS).

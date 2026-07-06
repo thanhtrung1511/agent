@@ -13,9 +13,16 @@ Bộ **Claude Code skills** phục vụ quy trình SEO & nội dung.
 | [`onpage-check`](skills/onpage-check) | Kiểm tra SEO on-page kỹ thuật của một URL (title, meta, heading, ALT…) |
 | [`keyword`](skills/keyword) | Gom nhóm / phân loại keyword SEO |
 
+## Agents
+
+| Agent | Chức năng |
+|---|---|
+| [`seo-writer`](agents/seo-writer.md) | Sáng tạo nội dung SEO: outline + title/meta + **thiết kế ảnh** (dùng skills `content-outline`, `meta-writer`, `content-image`) |
+| [`seo-auditor`](agents/seo-auditor.md) | Kiểm định & chấm điểm bài nha khoa + soát on-page (dùng skills `content-score-nganhnhakhoa`, `onpage-check`) |
+
 ## Cài đặt
 
-Copy thư mục skill vào `~/.claude/skills/` là dùng được. Trong Claude Code gọi bằng
+Copy thư mục skill vào `~/.claude/skills/` và file agent vào `~/.claude/agents/` là dùng được. Trong Claude Code gọi bằng
 `/<tên-skill>` hoặc nói yêu cầu tương ứng, ví dụ *"lên dàn ý bài về X"*, *"làm thumbnail cho bài"*.
 
 ## Yêu cầu

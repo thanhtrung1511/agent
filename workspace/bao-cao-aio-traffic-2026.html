@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Báo cáo: Tác động AI Overview đến Traffic Website 2026</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+  :root{
+    --bg:#f7f6f2; --card:#ffffff; --ink:#1a1a19; --ink2:#52514e; --muted:#898781;
+    --line:#e6e4dc; --accent:#185fa5; --accent-bg:#e6f1fb; --red:#c0392b; --green:#0f6e56;
+    --amber:#a05a00;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px;}
+  header{border-bottom:3px solid var(--accent);padding-bottom:20px;margin-bottom:8px;}
+  .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 6px;}
+  h1{font-size:30px;line-height:1.2;margin:0 0 10px;font-weight:700;}
+  .sub{font-size:15px;color:var(--ink2);margin:0;}
+  .meta{font-size:13px;color:var(--muted);margin-top:10px;}
+  h2{font-size:22px;margin:44px 0 4px;font-weight:700;padding-top:12px;}
+  h2 .q{color:var(--accent);}
+  h3{font-size:17px;margin:26px 0 8px;font-weight:600;}
+  p{margin:10px 0;font-size:15.5px;}
+  .lead{font-size:16px;color:var(--ink2);}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:18px 0;}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:20px 0;}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;}
+  .kpi .n{font-size:30px;font-weight:700;color:var(--accent);line-height:1.1;}
+  .kpi.red .n{color:var(--red);} .kpi.green .n{color:var(--green);}
+  .kpi .l{font-size:13px;color:var(--ink2);margin-top:6px;}
+  .kpi .s{font-size:11.5px;color:var(--muted);margin-top:8px;}
+  .chartcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px 16px;margin:20px 0;}
+  .chartcard .ct{font-size:16px;font-weight:600;margin:0 0 2px;}
+  .chartcard .cs{font-size:13px;color:var(--ink2);margin:0 0 14px;}
+  .chartbox{position:relative;width:100%;}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px;font-size:12.5px;color:var(--ink2);}
+  .legend span{display:flex;align-items:center;gap:6px;}
+  .dot{width:11px;height:11px;border-radius:3px;display:inline-block;}
+  .src{font-size:12px;color:var(--muted);margin:12px 0 0;border-top:1px dashed var(--line);padding-top:10px;}
+  .callout{border-left:4px solid var(--accent);background:var(--accent-bg);border-radius:0 10px 10px 0;padding:14px 18px;margin:18px 0;font-size:15px;}
+  .callout.warn{border-color:var(--amber);background:#fbf1e0;}
+  .callout b{color:var(--accent);} .callout.warn b{color:var(--amber);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.5px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{background:#f0eee7;font-weight:600;font-size:12.5px;color:var(--ink2);text-transform:uppercase;letter-spacing:.03em;}
+  tr:last-child td{border-bottom:none;}
+  td .fig{font-weight:600;color:var(--ink);}
+  a{color:var(--accent);text-decoration:none;} a:hover{text-decoration:underline;}
+  ul{margin:10px 0;padding-left:22px;} li{margin:7px 0;font-size:15.5px;}
+  .rec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 24px 18px;margin:20px 0;}
+  .rec ol{padding-left:22px;} .rec li{margin:10px 0;}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);}
+  .tag{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;background:var(--accent-bg);color:var(--accent);margin-left:8px;vertical-align:middle;}
+  @media print{body{background:#fff;} .card,.chartcard,.kpi,table{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Báo cáo phân tích thị trường · SEO &amp; AI Search</p>
+  <h1>Tác động của AI Overview đến traffic website &amp; tương lai của SEO</h1>
+  <p class="sub">Dữ liệu có dẫn chứng — thị trường Việt Nam &amp; toàn cầu, cập nhật Q2/2026</p>
+  <p class="meta">Người thực hiện: Bố của Bông · Ngày lập: 02/07/2026 · Mọi số liệu đều kèm nguồn kiểm chứng ở phần cuối</p>
+</header>
+
+<h2>Tóm tắt nhanh</h2>
+<div class="kpis">
+  <div class="kpi red"><div class="n">−47%</div><div class="l">Click giảm khi có AIO (15% → 8%)</div><div class="s">Pew Research · 69.000 lượt search</div></div>
+  <div class="kpi red"><div class="n">72%</div><div class="l">Tìm xong không click (zero-click) khi có AIO</div><div class="s">ISB + Carnegie Mellon · RCT 2026</div></div>
+  <div class="kpi"><div class="n">25%</div><div class="l">Truy vấn Google có AIO (Q1/2026)</div><div class="s">Digital Applied · 21,9 triệu search</div></div>
+  <div class="kpi green"><div class="n">4,4×</div><div class="l">Giá trị khách đến từ AI search</div><div class="s">Semrush</div></div>
+</div>
+<p class="lead">Organic traffic từ Google đang <b>giảm rõ rệt</b> vì AI Overview trả lời thẳng trên trang kết quả. Nhưng mức giảm <b>không đồng đều</b>: web thông tin bị nặng, web bán hàng ít bị hơn. SEO <b>vẫn cần</b> — chỉ là đổi mục tiêu từ "lên top để được click" sang "lọt vào câu trả lời của AI".</p>
+
+<h2><span class="q">Câu 1.</span> Traffic website ở VN đang tăng hay giảm?</h2>
+<p class="lead">Kết luận: <b>Organic traffic giảm</b>, mức độ tuỳ loại website. Traffic "thông tin" bốc hơi mạnh; traffic "bán hàng/dịch vụ" ít bị hơn.</p>
+
+<div class="chartcard">
+  <p class="ct">1. Khi có AI Overview, tỷ lệ click giảm gần một nửa</p>
+  <p class="cs">% lượt tìm kiếm mà người dùng bấm vào một liên kết</p>
+  <div class="legend">
+    <span><span class="dot" style="background:#1baf7a"></span>Bấm kết quả — KHÔNG có AIO (15%)</span>
+    <span><span class="dot" style="background:#eda100"></span>Bấm kết quả — CÓ AIO (8%)</span>
+    <span><span class="dot" style="background:#e34948"></span>Bấm link TRONG hộp AIO (1%)</span>
+  </div>
+  <div class="chartbox" style="height:230px"><canvas id="c1"></canvas></div>
+  <p class="src">Nguồn: <b>Pew Research Center</b> (7/2025) — theo dõi 900 người Mỹ, ~69.000 lượt tìm kiếm, tháng 3/2025.</p>
+</div>
+
+<div class="chartcard">
+  <p class="ct">2. Zero-click tăng vọt khi bật AI Overview</p>
+  <p class="cs">% lượt tìm kiếm kết thúc mà không click vào web nào</p>
+  <div class="legend">
+    <span><span class="dot" style="background:#898781"></span>Không có AIO (54%)</span>
+    <span><span class="dot" style="background:#e34948"></span>Có AIO (72%)</span>
+  </div>
+  <div class="chartbox" style="height:210px"><canvas id="c2"></canvas></div>
+  <p class="src">Nguồn: <b>Agarwal &amp; Sen</b> (Indian School of Business + Carnegie Mellon), thí nghiệm ngẫu nhiên có đối chứng, 1.065 người Mỹ, 1–2/2026. Cùng nghiên cứu ghi nhận click organic <b>giảm 38%</b>.</p>
+</div>
+
+<div class="chartcard">
+  <p class="ct">3. Độ phủ AI Overview tăng nhanh — và còn tăng tiếp</p>
+  <p class="cs">% truy vấn Google hiển thị hộp AI Overview</p>
+  <div class="chartbox" style="height:250px"><canvas id="c3"></canvas></div>
+  <p class="src">Nguồn: <b>Semrush</b> (2–3/2025), <b>Digital Applied</b> (nghiên cứu 21,9 triệu lượt tìm kiếm, Q1/2026); mốc 2028 là dự báo của Semrush.</p>
+</div>
+
+<div class="callout warn">
+  <b>⚠ Lưu ý minh bạch về số liệu VN:</b> Việt Nam <b>chưa có bộ dữ liệu công khai, cỡ mẫu lớn, kiểm chứng độc lập</b> riêng về mức tụt traffic do AIO. Các con số trên là nghiên cứu Mỹ/toàn cầu (Pew, ISB+CMU, Semrush) — chuẩn đáng tin nhất hiện có. VN đi theo cùng đợt triển khai AIO của Google nên xu hướng tương tự; các agency VN khi viết chủ đề này cũng dẫn lại chính Semrush &amp; Pew. Con số VN "chắc nịch" chỉ có được từ Google Search Console của chính website đang phân tích.
+</div>
+
+<p><b>Vì sao không phải web nào cũng giảm như nhau:</b> 88,1% từ khoá kích hoạt AIO là loại <b>"thông tin"</b> (là gì / cách làm / định nghĩa) — đây là thứ AI trả lời gọn, người dùng đọc xong là đủ. Ngược lại, truy vấn <b>mua sắm/dịch vụ</b> buộc người dùng vào web để xem giá, sản phẩm, đặt hàng nên ít bị AIO nuốt.</p>
+
+<h2><span class="q">Câu 2.</span> User được AI trả lời ngay trên Google, ít click web — vậy còn cần đầu tư SEO?</h2>
+<p class="lead">Kết luận: <b>CÓ — nhưng đổi cách làm.</b> Nhận định "click ít đi, click còn lại là nhu cầu thật" là <b>đúng</b>. Nhưng chính vì thế mà bỏ SEO là mất trắng cả 2 mặt trận.</p>
+
+<div class="chartcard">
+  <p class="ct">4. Click ít hơn — nhưng khách từ AI search giá trị hơn nhiều</p>
+  <p class="cs">Vì sao "được AI trích dẫn" quan trọng hơn "tổng lượt truy cập"</p>
+  <div class="kpis" style="margin:8px 0 4px">
+    <div class="kpi green"><div class="n">4,4×</div><div class="l">Khách AI search giá trị hơn khách organic thường</div><div class="s">Semrush</div></div>
+    <div class="kpi green"><div class="n">+42,8%</div><div class="l">Tăng trưởng lượt truy cập qua AI search (YoY)</div><div class="s">Wix AI Search Lab · 15,6 → 27,4 tỷ</div></div>
+    <div class="kpi"><div class="n">1%</div><div class="l">User bấm link TRONG hộp AIO → phải là nguồn được trích dẫn mới ăn</div><div class="s">Pew Research</div></div>
+  </div>
+  <p class="src">Được AI trích dẫn = có mặt trong câu trả lời user đọc. Không SEO = AI không "thấy" web bạn = không bao giờ được nhắc tên.</p>
+</div>
+
+<h3>3 lý do vẫn phải đầu tư SEO (có dẫn chứng)</h3>
+<ul>
+  <li><b>Muốn được AI nhắc tên thì vẫn phải làm SEO.</b> AI Overview lấy nội dung từ các web uy tín. Khách từ AI search giá trị gấp 4,4 lần và kênh này tăng 42,8%/năm — muốn vào đó bắt buộc có SEO + nội dung chất lượng.</li>
+  <li><b>Click còn lại tuy ít nhưng "vàng".</b> User chịu bỏ AIO để click là người nhu cầu thật, ý định mua. SEO giờ nhắm đúng nhóm này: từ khoá thương mại, "mua ở đâu", "giá", "review", "so sánh A vs B" — loại AI khó trả lời gọn.</li>
+  <li><b>Đừng đổ tiền sai chỗ.</b> 88,1% truy vấn AIO là "thông tin" → ngừng đầu tư bài "là gì / định nghĩa"; dồn vào nội dung độc quyền + trang bán hàng + Schema để được trích dẫn.</li>
+</ul>
+
+<div class="callout">
+  <b>KPI phải đổi:</b> đừng đo bằng "tổng lượt truy cập" nữa. Đo bằng <b>tỷ lệ được AI trích dẫn</b>, <b>số đơn / lead</b>, và <b>doanh thu trên mỗi click</b>. Traffic giảm nhưng đơn hàng giữ nguyên/tăng = SEO vẫn đang hiệu quả.
+</div>
+
+<h2>Khuyến nghị hành động</h2>
+<div class="rec">
+<ol>
+  <li><b>Đừng cắt SEO</b> — chuyển ngân sách sang SEO tối ưu-cho-AI (GEO/AEO).</li>
+  <li><b>Ưu tiên trang bán hàng/dịch vụ &amp; từ khoá thương mại</b> — nơi AI không nuốt được click.</li>
+  <li><b>Cắt bớt bài "định nghĩa / là gì"</b>, thay bằng review thật, so sánh giá, kinh nghiệm, ảnh/video độc quyền.</li>
+  <li><b>Gắn Structured Data / Schema</b> (Product, FAQ, Review, LocalBusiness) để AI đọc &amp; trích dẫn được.</li>
+  <li><b>Đo lại bằng Google Search Console</b> để biết chính xác trang nào đang tụt.</li>
+  <li><b>Đầu tư kênh ngoài Google</b> (Facebook, Zalo, TikTok, khách quay lại trực tiếp) để giảm lệ thuộc.</li>
+</ol>
+</div>
+
+<h2>Phụ lục — Bảng số liệu gốc &amp; nguồn</h2>
+<table>
+  <thead><tr><th style="width:34px">#</th><th>Số liệu</th><th>Ai công bố</th><th>Cỡ mẫu / cách đo</th><th>Thời điểm</th><th>Nguồn</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><span class="fig">8%</span> click khi có AIO (vs <span class="fig">15%</span> không có)</td><td>Pew Research Center</td><td>900 người Mỹ, ~69.000 lượt search</td><td>3/2025</td><td><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">pewresearch.org</a></td></tr>
+    <tr><td>2</td><td>Chỉ <span class="fig">1%</span> bấm link trong hộp AIO</td><td>Pew Research Center</td><td>cùng dữ liệu #1</td><td>3/2025</td><td><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">pewresearch.org</a></td></tr>
+    <tr><td>3</td><td>AIO làm <span class="fig">giảm 38%</span> click organic</td><td>Agarwal &amp; Sen (ISB + Carnegie Mellon)</td><td>RCT, 1.065 người Mỹ, tiện ích Chrome</td><td>1–2/2026</td><td><a href="https://www.searchenginejournal.com/ai-overviews-cut-organic-clicks-38-field-study-finds/573145/">searchenginejournal.com</a></td></tr>
+    <tr><td>4</td><td>Zero-click <span class="fig">54% → 72%</span> khi có AIO</td><td>cùng nghiên cứu #3</td><td>AIO xuất hiện ở 42% truy vấn, top 85% số lần</td><td>1–2/2026</td><td><a href="https://www.searchenginejournal.com/ai-overviews-cut-organic-clicks-38-field-study-finds/573145/">searchenginejournal.com</a></td></tr>
+    <tr><td>5</td><td>Kết thúc phiên sau khi thấy AIO: <span class="fig">26%</span> (vs 16%)</td><td>Pew Research Center</td><td>~69.000 lượt search</td><td>3/2025</td><td><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">pewresearch.org</a></td></tr>
+    <tr><td>6</td><td>Độ phủ AIO <span class="fig">7,64% → 13,14%</span></td><td>Semrush</td><td>Dữ liệu SERP quy mô lớn</td><td>2–3/2025</td><td><a href="https://contently.com/2026/04/27/ai-overview-traffic-impact/">contently.com</a></td></tr>
+    <tr><td>7</td><td><span class="fig">25,11%</span> truy vấn có AIO (Q1/2026)</td><td>Digital Applied</td><td>21,9 triệu lượt search</td><td>Q1/2026</td><td><a href="https://contently.com/2026/04/27/ai-overview-traffic-impact/">contently.com</a></td></tr>
+    <tr><td>8</td><td><span class="fig">83%</span> truy vấn có AIO không click</td><td>Digital Applied</td><td>cùng #7</td><td>Q1/2026</td><td><a href="https://contently.com/2026/04/27/ai-overview-traffic-impact/">contently.com</a></td></tr>
+    <tr><td>9</td><td>Zero-click chung <span class="fig">~68%</span> đầu 2026</td><td>Search Engine Land (tổng hợp)</td><td>Nhiều dataset</td><td>Đầu 2026</td><td><a href="https://searchengineland.com/google-zero-click-searches-2026-study-479717">searchengineland.com</a></td></tr>
+    <tr><td>10</td><td>Khách AI search giá trị <span class="fig">gấp 4,4×</span></td><td>Semrush</td><td>—</td><td>2026</td><td><a href="https://contently.com/2026/04/27/ai-overview-traffic-impact/">contently.com</a></td></tr>
+    <tr><td>11</td><td>Truy cập AI search <span class="fig">+42,8% YoY</span> (15,6 → 27,4 tỷ)</td><td>Wix AI Search Lab</td><td>—</td><td>Q1/2026</td><td><a href="https://contently.com/2026/04/27/ai-overview-traffic-impact/">contently.com</a></td></tr>
+    <tr><td>12</td><td><span class="fig">88,1%</span> từ khoá AIO là loại "thông tin"</td><td>Semrush (dẫn lại bởi TopOnSeek, VN)</td><td>—</td><td>2025–2026</td><td><a href="https://www.toponseek.com/blogs/giam-traffic-do-ai-overviews/">toponseek.com</a></td></tr>
+  </tbody>
+</table>
+
+<footer>
+  Báo cáo tổng hợp từ nghiên cứu độc lập (Pew Research Center, Indian School of Business &amp; Carnegie Mellon), dữ liệu ngành (Semrush, Digital Applied, Wix AI Search Lab) và nguồn agency Việt Nam (TopOnSeek). Số liệu có thể chênh giữa các nguồn do khác tập truy vấn &amp; phương pháp đo. Số liệu chính xác cho từng website cần lấy từ Google Search Console của chính website đó.
+</footer>
+
+</div>
+
+<script>
+const ink = '#898781';
+const grid = 'rgba(137,135,129,0.18)';
+const base = {
+  responsive:true, maintainAspectRatio:false,
+  plugins:{ legend:{display:false}, tooltip:{callbacks:{label:c=>c.parsed.y+'%'}} },
+  scales:{
+    y:{beginAtZero:true, ticks:{color:ink, callback:v=>v+'%'}, grid:{color:grid}},
+    x:{ticks:{color:ink, autoSkip:false, font:{size:12}}, grid:{display:false}}
+  }
+};
+new Chart(document.getElementById('c1'),{
+  type:'bar',
+  data:{labels:[['Bấm kết quả','(không AIO)'],['Bấm kết quả','(có AIO)'],['Bấm link','trong AIO']],
+    datasets:[{data:[15,8,1],backgroundColor:['#1baf7a','#eda100','#e34948'],borderRadius:5,maxBarThickness:100}]},
+  options:{...base, scales:{...base.scales, y:{...base.scales.y, max:20}}}
+});
+new Chart(document.getElementById('c2'),{
+  type:'bar',
+  data:{labels:['Không có AIO','Có AIO'],
+    datasets:[{data:[54,72],backgroundColor:['#898781','#e34948'],borderRadius:5,maxBarThickness:110}]},
+  options:{...base, scales:{...base.scales, y:{...base.scales.y, max:80}}}
+});
+new Chart(document.getElementById('c3'),{
+  type:'line',
+  data:{labels:['2/2025','3/2025','Q1/2026','2028 (dự báo)'],
+    datasets:[{data:[7.6,13.1,25.1,50],borderColor:'#185fa5',backgroundColor:'rgba(24,95,165,0.10)',
+      borderWidth:2.5,fill:true,tension:0.3,pointRadius:5,pointBackgroundColor:'#185fa5',
+      segment:{borderDash:c=>c.p1DataIndex===3?[6,5]:undefined}}]},
+  options:{...base, scales:{...base.scales, y:{...base.scales.y, max:60}}}
+});
+</script>
+</body>
+</html>

@@ -6,6 +6,7 @@ Bộ **Claude Code skills** phục vụ quy trình SEO & nội dung.
 
 | Skill | Chức năng |
 |---|---|
+| [`seo-pipeline`](skills/seo-pipeline) | **Trọn gói:** đưa link bài cũ hoặc từ khóa → tự nhận diện → chấm/viết → viết lại (outline → bài → ảnh) → chấm lại, lặp tới khi đạt chuẩn |
 | [`content-outline`](skills/content-outline) | Dựng dàn ý bài viết chuẩn SEO từ một từ khóa chính |
 | [`meta-writer`](skills/meta-writer) | Viết title tag + meta description chuẩn SEO |
 | [`content-image`](skills/content-image) | Thiết kế ảnh bài viết (thumbnail, infographic, sơ đồ…) bằng SVG rồi xuất PNG sắc nét — miễn phí, không cần API |

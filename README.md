@@ -22,3 +22,11 @@ Copy thư mục skill vào `~/.claude/skills/` là dùng được. Trong Claude 
 
 - Một số skill dùng Python 3 cho script phụ trợ.
 - `content-image` render SVG→PNG bằng Google Chrome (fallback `qlmanage` trên macOS).
+
+## workspace/
+
+Nội dung công việc đi kèm (độc lập, không liên kết repo khác):
+
+- `Webpetshop/` — website petshop "Bố của Bông" (đã tách khỏi repo gốc).
+- `ho-xuong-ham-co-nieng-rang-duoc-khong.md` — bài viết SEO mẫu.
+- `bao-cao-aio-traffic-2026.html`, `Dinh-huong-SEO-Nhua-Viet-Nam-2026.xlsx`, `output/` — báo cáo & dữ liệu SEO.

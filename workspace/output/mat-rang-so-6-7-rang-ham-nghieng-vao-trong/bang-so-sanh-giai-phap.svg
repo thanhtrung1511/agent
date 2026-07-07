@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F7FAFB"/>
+  <text x="600" y="72" text-anchor="middle" font-family="'Montserrat',sans-serif"
+        font-size="44" font-weight="800" fill="#0F2E3D">3 giải pháp cho răng hàm nghiêng vào trong</text>
+
+  <!-- Cột 1: Niềng -->
+  <rect x="50" y="120" width="350" height="540" rx="24" fill="#FFFFFF" stroke="#E2ECEF"/>
+  <rect x="50" y="120" width="350" height="88" rx="24" fill="#0A7C8A"/>
+  <rect x="50" y="172" width="350" height="36" fill="#0A7C8A"/>
+  <text x="225" y="177" text-anchor="middle" font-family="'Montserrat',sans-serif"
+        font-size="30" font-weight="800" fill="#FFFFFF">CHỈNH NHA</text>
+  <g font-family="'Be Vietnam Pro',sans-serif" font-size="25" fill="#0F2E3D">
+    <text x="80" y="270">• Kéo răng về vị trí</text>
+    <text x="80" y="335">• Không mài răng thật</text>
+    <text x="80" y="400">• Không ngăn tiêu xương</text>
+    <text x="80" y="465">• Thời gian 1,5–2 năm</text>
+    <text x="80" y="530" fill="#5B7683">Hợp: răng nghiêng nhẹ</text>
+  </g>
+
+  <!-- Cột 2: Cầu răng -->
+  <rect x="425" y="120" width="350" height="540" rx="24" fill="#FFFFFF" stroke="#E2ECEF"/>
+  <rect x="425" y="120" width="350" height="88" rx="24" fill="#5B7683"/>
+  <rect x="425" y="172" width="350" height="36" fill="#5B7683"/>
+  <text x="600" y="177" text-anchor="middle" font-family="'Montserrat',sans-serif"
+        font-size="30" font-weight="800" fill="#FFFFFF">CẦU RĂNG SỨ</text>
+  <g font-family="'Be Vietnam Pro',sans-serif" font-size="25" fill="#0F2E3D">
+    <text x="455" y="270">• Mài 2 răng kế cận</text>
+    <text x="455" y="335">• Nhanh, không phẫu thuật</text>
+    <text x="455" y="400">• Không ngăn tiêu xương</text>
+    <text x="455" y="465">• Thời gian 1–2 tuần</text>
+    <text x="455" y="530" fill="#5B7683">Hợp: ngại phẫu thuật</text>
+  </g>
+
+  <!-- Cột 3: Implant (nổi bật) -->
+  <rect x="800" y="120" width="350" height="540" rx="24" fill="#FFFFFF" stroke="#0FB6A6" stroke-width="3"/>
+  <rect x="800" y="120" width="350" height="88" rx="24" fill="#0FB6A6"/>
+  <rect x="800" y="172" width="350" height="36" fill="#0FB6A6"/>
+  <text x="975" y="177" text-anchor="middle" font-family="'Montserrat',sans-serif"
+        font-size="30" font-weight="800" fill="#FFFFFF">CẤY GHÉP IMPLANT</text>
+  <g font-family="'Be Vietnam Pro',sans-serif" font-size="23" fill="#0F2E3D">
+    <text x="828" y="270">• Trụ Titan thay chân răng</text>
+    <text x="828" y="335">• Không mài răng bên cạnh</text>
+    <text x="828" y="400" font-weight="700" fill="#0A7C8A">• Ngăn tiêu xương hàm</text>
+    <text x="828" y="465">• Tích hợp 3–6 tháng</text>
+    <text x="828" y="530" fill="#5B7683">Hợp: bền lâu dài</text>
+  </g>
+</svg>

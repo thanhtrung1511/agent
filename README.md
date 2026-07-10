@@ -79,8 +79,12 @@ agent/
 
 ## Kết quả chạy
 
-Thư mục [`outputs/`](outputs) chứa output thật của một lần agent điều phối chạy trên bài
-"hô xương hàm có niềng răng được không" (chấm điểm → viết lại → chấm lại).
+Output thật của một lần agent điều phối chạy trọn vòng (đề "mất răng số 6/7 — răng hàm nghiêng
+vào trong", pipeline đạt **88,7/100**):
+
+- Bài + ảnh: [`workspace/output/mat-rang-so-6-7-rang-ham-nghieng-vao-trong/`](workspace/output/mat-rang-so-6-7-rang-ham-nghieng-vao-trong)
+  — bài `.md`, thumbnail, infographic cơ chế, bảng so sánh giải pháp, card số liệu (đủ PNG + SVG gốc).
+- Log phiên chạy: [`workspace/conversations/`](workspace/conversations).
 
 ## Yêu cầu
 
